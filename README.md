@@ -26,6 +26,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [Manticore Search](https://github.com/manticoresoftware/manticoresearch) - Search database for full-text, vector and hybrid search with an SQL interface and faceting.
 - [Meilisearch](https://github.com/meilisearch/meilisearch) - Search engine with typo tolerance, faceted filters and hybrid search, designed for search-as-you-type.
 - [OpenSearch](https://github.com/opensearch-project/OpenSearch) - Distributed search and analytics engine with full-text, vector and hybrid search, forked from Elasticsearch.
+- [Tantivy](https://github.com/quickwit-oss/tantivy) - Full-text search engine library in Rust, inspired by Apache Lucene.
 - [Typesense](https://github.com/typesense/typesense) - Search engine with typo tolerance, faceting, synonyms, merchandising rules and vector search.
 - [Vespa](https://github.com/vespa-engine/vespa) - Search and recommendation engine that combines text, vector and structured search with ranking models at query time.
 
